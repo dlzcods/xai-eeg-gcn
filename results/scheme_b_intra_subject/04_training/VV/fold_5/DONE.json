@@ -1,0 +1,78 @@
+{
+  "task": "VV",
+  "fold": 5,
+  "train": [
+    "VER01",
+    "VER02",
+    "VER03",
+    "VER04",
+    "VER05",
+    "VER06",
+    "VER07",
+    "VIS10",
+    "VIS11",
+    "VIS12",
+    "VIS13",
+    "VIS14",
+    "VIS08",
+    "VIS09"
+  ],
+  "val": [
+    "VER01",
+    "VER02",
+    "VER03",
+    "VER04",
+    "VER05",
+    "VER06",
+    "VER07",
+    "VIS10",
+    "VIS11",
+    "VIS12",
+    "VIS13",
+    "VIS14",
+    "VIS08",
+    "VIS09"
+  ],
+  "test": [
+    "VER01",
+    "VER02",
+    "VER03",
+    "VER04",
+    "VER05",
+    "VER06",
+    "VER07",
+    "VIS10",
+    "VIS11",
+    "VIS12",
+    "VIS13",
+    "VIS14",
+    "VIS08",
+    "VIS09"
+  ],
+  "blocks": {
+    "train": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "val": [
+      6
+    ],
+    "test": [
+      5
+    ]
+  },
+  "n_train_graphs": 336,
+  "n_val_graphs": 84,
+  "n_test_graphs": 84,
+  "epoch": 110,
+  "val_acc": 0.7261904761904762,
+  "val_loss": 0.6923396700904483,
+  "stop_reason": "early_stop",
+  "epochs_run": 117,
+  "minutes": 0.27,
+  "train_loss": 0.34044294697897776,
+  "train_acc": 0.8541666666666666,
+  "config_hash": "393618b71e5a"
+}

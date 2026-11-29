@@ -1,0 +1,3 @@
+task,class,TP,FP,FN,TN
+VV,verbal,3,6,4,1
+VV,visual,1,4,6,3

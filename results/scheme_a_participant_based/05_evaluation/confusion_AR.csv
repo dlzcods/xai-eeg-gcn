@@ -1,0 +1,3 @@
+task,class,TP,FP,FN,TN
+AR,active,2,6,5,1
+AR,reflective,1,5,6,2

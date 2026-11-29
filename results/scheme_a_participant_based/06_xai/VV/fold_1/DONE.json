@@ -1,0 +1,12 @@
+{
+  "task": "VV",
+  "fold": 1,
+  "participants": [
+    "VER04",
+    "VIS08"
+  ],
+  "graphs": 72,
+  "config_hash": "275863030972",
+  "implementation": "batched",
+  "seconds": 0.82
+}

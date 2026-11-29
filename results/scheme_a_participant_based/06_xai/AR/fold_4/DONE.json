@@ -1,0 +1,12 @@
+{
+  "task": "AR",
+  "fold": 4,
+  "participants": [
+    "ACT05",
+    "REF09"
+  ],
+  "graphs": 72,
+  "config_hash": "275863030972",
+  "implementation": "batched",
+  "seconds": 0.8
+}

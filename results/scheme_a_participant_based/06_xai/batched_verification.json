@@ -1,0 +1,12 @@
+{
+  "n_graphs": 3,
+  "repeats": 5,
+  "max_mask_diff": 9.238719940185547e-07,
+  "same_top7_fraction": 1.0,
+  "max_fidelity_prob_diff": 5.960464477539063e-08,
+  "max_batched_vs_single_prob_diff": 5.960464477539063e-08,
+  "pyg_seconds": 8.75,
+  "batched_seconds": 0.55,
+  "torch_geometric": "2.8.1",
+  "device": "cuda"
+}

@@ -1,0 +1,7 @@
+{
+  "epoch": 15,
+  "val_acc": 0.5555555555555556,
+  "val_loss": 0.9179105758666992,
+  "stop_reason": "early_stop",
+  "epochs_run": 51
+}

@@ -1,0 +1,41 @@
+{
+  "task": "VV",
+  "fold": 1,
+  "train": [
+    "VER07",
+    "VER05",
+    "VER02",
+    "VER06",
+    "VER01",
+    "VIS14",
+    "VIS09",
+    "VIS12",
+    "VIS11",
+    "VIS13"
+  ],
+  "val": [
+    "VER03",
+    "VIS10"
+  ],
+  "test": [
+    "VER04",
+    "VIS08"
+  ],
+  "blocks": {
+    "train": null,
+    "val": null,
+    "test": null
+  },
+  "n_train_graphs": 360,
+  "n_val_graphs": 72,
+  "n_test_graphs": 72,
+  "epoch": 97,
+  "val_acc": 0.875,
+  "val_loss": 0.4569413926866319,
+  "stop_reason": "early_stop",
+  "epochs_run": 149,
+  "minutes": 0.38,
+  "train_loss": 0.3588198767768012,
+  "train_acc": 0.8638888888888889,
+  "config_hash": "275863030972"
+}

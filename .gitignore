@@ -1,0 +1,24 @@
+# Raw / external data: download it from Mendeley (see Dataset/README.md)
+/Dataset/*
+!/Dataset/README.md
+
+# Notebook and training output
+/outputs/
+/runs/
+*.pt
+*.pth
+*.npz
+*.zip
+
+# Environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+
+# Local notes and secrets
+AGENTS.md
+.env
+*.log

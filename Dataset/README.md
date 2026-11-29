@@ -18,19 +18,31 @@ The EEG data is a **public dataset** and is not stored in this repository (this 
 
 The dataset README on Mendeley describes every folder, file and column.
 
-## Where to put it for the notebooks
-
-The notebooks in this repository start from the **raw EEG and answer logs** (tier 1) and do their own preprocessing.
-
-- **Kaggle:** add the folder that contains `1. Active`, `2. Reflective`, `3. Verbal` and `4. Visual` as a dataset input. The notebook finds `1. Active` under `/kaggle/input` by itself.
-- **Local:** place that folder at
+## Files on Mendeley
 
 ```text
-Dataset/2. HMT-S/1. Raw EEG and Stimulus Logs/
-├── 1. Active/
-├── 2. Reflective/
-├── 3. Verbal/
-└── 4. Visual/
+1. Raw EEG and Stimulus Logs/      tier 1: raw EEG (CSV) and answer logs (XLSX)  <- used by the notebooks
+2. Preprocessed-verbal-visual/     tier 2: 1-second windows, Verbal vs Visual
+3. Preprocessed-active-reflective/ tier 2: 1-second windows, Active vs Reflective
+README.md                          describes every folder, file and column
 ```
 
-The four class folder names are how the notebook reads each participant's label. If the downloaded layout differs, rename or move the folders so these four names match.
+The full download is about 204 MB.
+
+## Where to put it for the notebooks
+
+The notebooks start from the **raw EEG and answer logs** (`1. Raw EEG and Stimulus Logs`) and do their own preprocessing. The two preprocessed folders are not needed.
+
+- **Kaggle:** add the dataset as an input. The notebook finds the folder `1. Active` under `/kaggle/input` by itself.
+- **Local:** download "Download All", unzip it, and put the folders inside `Dataset/`, for example:
+
+```text
+Dataset/
+└── 1. Raw EEG and Stimulus Logs/
+    ├── 1. Active/
+    ├── 2. Reflective/
+    ├── 3. Verbal/
+    └── 4. Visual/
+```
+
+The notebook searches `Dataset/` for a folder named `1. Active`. That name, together with `2. Reflective`, `3. Verbal` and `4. Visual` next to it, is how the notebook reads each participant's label. If the class folders sit at a different depth, that is fine; if they are named differently, rename them to these four names.

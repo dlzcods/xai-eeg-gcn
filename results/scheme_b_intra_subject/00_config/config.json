@@ -1,0 +1,69 @@
+{
+  "hash": "393618b71e5a",
+  "run_name": "main_v5b_sd",
+  "scheme": "question",
+  "config": {
+    "FS": 250.0,
+    "LOWCUT": 8.0,
+    "HIGHCUT": 30.0,
+    "FILTER_ORDER": 4,
+    "N_SOAL": 6,
+    "N_SESSION": 2,
+    "N_WINDOW": 15,
+    "WINDOW_SECONDS": 1,
+    "WINDOW_SAMPLES": 250,
+    "INCLUDE_VERBAL7": true,
+    "CHANNEL_NAMES": [
+      "Fp1",
+      "Fp2",
+      "F3",
+      "F4",
+      "C3",
+      "C4",
+      "O1",
+      "O2"
+    ],
+    "PLV_BASIS": "segment",
+    "SEGMENT_SECONDS": 5,
+    "NODE_FEATURES": [
+      "log_alpha",
+      "log_beta",
+      "strength"
+    ],
+    "NODE_NORM": "participant_global",
+    "EDGE_NORM": null,
+    "SCALER": null,
+    "ALPHA_BAND": [
+      8.0,
+      13.0
+    ],
+    "BETA_BAND": [
+      13.0,
+      30.0
+    ],
+    "TASKS": {
+      "AR": [
+        "active",
+        "reflective"
+      ],
+      "VV": [
+        "verbal",
+        "visual"
+      ]
+    },
+    "SPLIT_SCHEME": "question",
+    "SEED": 42,
+    "N_FOLDS": 6,
+    "DROPOUT": 0.3,
+    "LR": 0.001,
+    "WEIGHT_DECAY": 0.0001,
+    "BATCH_SIZE": 16,
+    "MAX_EPOCHS": 200,
+    "PATIENCE": 50,
+    "XAI_REPEATS": 5,
+    "XAI_TOP_K": 7,
+    "XAI_MAX_GRAPHS_PER_PARTICIPANT": null,
+    "SMOKE_TEST": false
+  },
+  "created": "2026-10-30T09:53:12.485787"
+}

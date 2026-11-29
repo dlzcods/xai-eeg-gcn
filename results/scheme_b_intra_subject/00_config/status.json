@@ -1,0 +1,12 @@
+{
+  "train_done": {
+    "AR": 6,
+    "VV": 6
+  },
+  "xai_done": {
+    "AR": 6,
+    "VV": 6
+  },
+  "minutes_used": 5.8,
+  "config_hash": "393618b71e5a"
+}

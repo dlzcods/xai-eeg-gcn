@@ -68,6 +68,7 @@ Scheme B can look better because the model may recognise the person instead of t
 ```text
 xai-eeg-gcn/
 ├── README.md
+├── LICENSE                       CC BY 4.0, same as the dataset
 ├── requirements.txt
 ├── .gitignore
 ├── Dataset/
@@ -100,7 +101,7 @@ See [`Dataset/README.md`](Dataset/README.md) for the folder layout the notebooks
 ### Option 1: Kaggle (recommended, this is how the reported runs were made)
 
 1. Create a Kaggle notebook and upload `notebooks/eeg_gcn_v5_skema_a.ipynb` (or `..._b.ipynb`).
-2. Add the raw EEG folder (the one that contains `1. Active`, `2. Reflective`, `3. Verbal`, `4. Visual`) as a Kaggle dataset input. The notebook finds `1. Active` under `/kaggle/input` automatically.
+2. Add the downloaded Mendeley dataset as a Kaggle dataset input. The notebook searches `/kaggle/input` for the folder `1. Active` by itself, so the exact folder layout does not matter.
 3. Turn on Internet (the first cell installs `torch_geometric==2.8.1`) and choose a GPU.
 4. Run once with `SMOKE_TEST = True` to check the setup. Then set `SMOKE_TEST = False` and use **Save Version, Save & Run All**.
 5. An interrupted run can continue: add the previous version's output as an input. Folds that already have `DONE.json` are skipped.
@@ -114,11 +115,11 @@ git clone https://github.com/dlzcods/xai-eeg-gcn.git
 cd xai-eeg-gcn
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-# put the dataset under Dataset/ as described in Dataset/README.md
+# download the Mendeley dataset and unzip it inside Dataset/ (see Dataset/README.md)
 jupyter lab
 ```
 
-Open a notebook from inside the repository folder. The notebook looks for the project root (a folder that has both `requirements.txt` and `notebooks/`) and writes its output to `outputs/kaggle_local/` (git-ignored). A GPU is strongly advised for the GNNExplainer step.
+Open a notebook from inside the repository folder. The notebook finds the raw EEG by searching `Dataset/` for the folder `1. Active`. It also looks for the project root (a folder that has both `requirements.txt` and `notebooks/`) and writes its output to `outputs/kaggle_local/` (git-ignored). A GPU is strongly advised for the GNNExplainer step.
 
 ## Reproducing the thesis figures
 
@@ -159,7 +160,7 @@ Not included, to keep the repository small: model weights (`*.pt`), cached graph
 - **Small sample.** The data has 28 participants (7 per class). Results describe this sample and should not be read as a general claim.
 - **Label source.** Labels come from ILS screening done by the dataset authors. The notebooks do not recompute ILS.
 - **Explanations are model explanations.** A highlighted channel pair shows what the trained GCN used. It is not proof of a brain mechanism.
-- **License.** No license has been chosen for the code yet, so the default copyright applies. The dataset has its own CC BY 4.0 license from its authors.
+- **License.** The code and results follow the dataset license, CC BY 4.0 (see `LICENSE`). Please give credit to this thesis and to the dataset authors.
 
 ## Citation
 
